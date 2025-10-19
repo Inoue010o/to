@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Single Column Web Page</title>
+	<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+	<div id="wrap">
+	<header>
+		<h1><a href="index.html">Tosu City</a></h1>
+
+		<input type="checkbox" id="navBtn">  
+		<label for="navBtn" class="open"><span></span></label>
+
+		<nav>
+			<ul>
+				<li><a href="index.html">鳥栖市について</a></li>
+				<li><a href="about.html">景色</a></li>
+				<li><a href="works.html">施設</a></li>
+				<li><a href="contact.html">グルメ</a></li>
+			</ul>
+		</nav>
+		<picture>
+		  <source media="(max-width: 599px)" srcset="images/square.png">
+		  <source media="(min-width: 200px)" srcset="images/inopue.jpg">
+		  <img src="images/inopue.jpg" alt="メインビジュアル">
+		</picture>
+	</header>
+
+	<main>
+		<section class="sec01">
+			<h2></h2>
+			<p></p>
+		</section>
+		<section class="sec02">
+			<h2></h2>
+			<p>サンプル</p>
+		</section>
+		<section class="sec03">
+			<div class="container">
+				<img src="images/8932.jpeg" alt="">
+				<img src="images/8933.jpeg" alt="">
+				<img src="images/20200615_204827 2.jpg" alt="">
+				<img src="images/20200621_184008.jpg" alt="">
+				<img src="images/20200830_073142.jpg" alt="">
+				<img src="images/20210204_150210.jpg" alt="">
+			</div>
+		</section>
+	</main>
+
+	<footer>
+		<p>© Tosu </p>
+	</footer>
+</div>
+</body>
+
+</html>
